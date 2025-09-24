@@ -1,0 +1,18 @@
+[submodule "Dependencies/GLFW"]
+	path = Dependencies/GLFW
+	url = https://github.com/stulu08/GLFW
+[submodule "Dependencies/imgui"]
+	path = Dependencies/imgui
+	url = https://github.com/stulu08/imgui
+[submodule "Dependencies/SDG"]
+	path = Dependencies/SDG
+	url = https://github.com/stulu08/SDG
+[submodule "Dependencies/SMMR"]
+	path = Dependencies/SMMR
+	url = https://github.com/stulu08/SMMR
+[submodule "Dependencies/st_stl"]
+	path = Dependencies/st_stl
+	url = https://github.com/stulu08/st_stl
+[submodule "Dependencies/glm"]
+	path = Dependencies/glm
+	url = https://github.com/g-truc/glm

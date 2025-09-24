@@ -1,0 +1,13 @@
+# Directoies
+.vs/
+bin/
+bin-int/
+__pycache__/
+Build/
+
+#Files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user 
+*.csproj
